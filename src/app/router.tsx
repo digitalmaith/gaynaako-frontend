@@ -9,6 +9,7 @@ import { NotFound } from "@/shared/components/NotFound";
 import { RouteError } from "@/shared/components/RouteError";
 import { withSuspense } from "@/shared/utils/withSuspense";
 import { Role } from "@/features/auth/types/auth.types";
+import AdminSourcesPage from "@/features/admin/pages/AdminSourcesPage";
 
 // --- Public ---
 const LandingPage = lazy(() => import("@/features/landing/pages/LandingPage"));
@@ -103,6 +104,7 @@ export const router = createBrowserRouter([
             children: [
               { path: "admin", element: withSuspense(AdminPage) },
               { path: "admin/users", element: withSuspense(AdminUsersPage) },
+              { path: "admin/emetteurs", element: withSuspense(AdminSourcesPage) },
               { path: "admin/opportunities", element: withSuspense(AdminOpportunitiesPage) },
               { path: "admin/logs", element: withSuspense(AdminLogsPage) },
             ],
